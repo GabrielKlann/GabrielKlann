@@ -55,4 +55,4 @@ Atualmente estou focado em melhorar minhas habilidades existentes e, em breve, p
 
 ### 📫 Como me encontrar
 - 💼 **LinkedIn:** [/in/seu-nome-de-usuario](https://linkedin.com)
-- 📧 **E-mail:** seu.email@provedor.com
+- 📧 **E-mail:** kl4nn080908@gmail.com
