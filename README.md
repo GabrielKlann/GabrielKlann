@@ -14,15 +14,15 @@ Sou estudante de Informática para Internet no CEDUP Diomício Freitas em Tubar�
 ### 🛠️ Tecnologias e Ferramentas
 
 #### **Linguagens & Web**
-![PHP](https://shields.io)
-![JavaScript](https://shields.io)
-![CSS3](https://shields.io)
+PHP
+JavaScript
+CSS
 
 #### **Banco de Dados**
-![MySQL](https://shields.io)
+MySQL
 
 #### **Editor de Código**
-![VS Code](https://shields.io)
+VS Code
 
 ---
 
