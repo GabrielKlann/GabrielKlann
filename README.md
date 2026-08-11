@@ -6,7 +6,7 @@ Sou estudante de Informática para Internet no CEDUP Diomício Freitas em Tubar�
 
 ### 🚀 Sobre Mim
 - 🏫 **Estudante:** Curso Técnico em Informática para Internet no CEDUP (Tubarão).
-- 💡 **Foco Atual:** Desenvolvimento Back-end e integração de sistemas web.
+- 💡 **Foco Atual:** Desenvolvimento Front-end, Back-end e integração de sistemas web.
 - 🎯 **Objetivo:** Conseguir minha primeira oportunidade no mercado de tecnologia (estágio ou júnior).
 
 ---
