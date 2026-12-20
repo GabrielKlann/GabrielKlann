@@ -40,16 +40,6 @@ Atualmente estou focado em melhorar minhas habilidades existentes e, em breve, p
 
 ---
 
-### 📊 Estatísticas do GitHub
-*(Para ativar os gráficos abaixo, mude o texto **seu-usuario-github** para o seu nome de usuário real do GitHub)*
-
-<p align="left">
-  <img src="https://vercel.app" height="150" alt="Estatísticas do GitHub" />
-  <img src="https://vercel.app" height="150" alt="Linguagens mais usadas" />
-</p>
-
----
-
 ### 📫 Como me encontrar
 - 💼 **LinkedIn:** 
 - 📧 **E-mail:** kl4nn080908@gmail.com
