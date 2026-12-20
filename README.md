@@ -1,6 +1,6 @@
 Olá, eu sou o Gabriel Klann! 👋
 
-Sou estudante de Informática para Internet no CEDUP Diomício Freitas em Tubarão - SC. Estou construindo minha jornada no desenvolvimento web, com foco em criar aplicações funcionais, seguras e bem estruturadas.
+Me formei recentemente em Informática para Internet no CEDUP Diomício Freitas em Tubarão - SC. Estou construindo minha jornada no desenvolvimento web, com foco em criar aplicações funcionais, seguras e bem estruturadas.
 
 ---
 
