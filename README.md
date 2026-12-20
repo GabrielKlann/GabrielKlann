@@ -36,7 +36,7 @@ Atualmente estou focado em melhorar minhas habilidades existentes e, em breve, p
 
 ### 📁 Projetos em Destaque
 
-**TCC: Desenvolvimento da parte do front-end
+TCC De Formação De Curso: Desenvolvimento da parte do front-end
 
 ---
 
