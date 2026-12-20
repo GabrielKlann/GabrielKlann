@@ -5,7 +5,7 @@ Sou estudante de Informática para Internet no CEDUP Diomício Freitas em Tubar�
 ---
 
 ### 🚀 Sobre Mim
-- 🏫 **Estudante:** Curso Técnico em Informática para Internet no CEDUP (Tubarão).
+- 🏫 **Formado:** Curso Técnico em Informática para Internet no CEDUP (Tubarão).
 - 💡 **Foco Atual:** Desenvolvimento Front-end, Back-end e integração de sistemas web.
 - 🎯 **Objetivo:** Conseguir minha primeira oportunidade no mercado de tecnologia (estágio ou júnior).
 
@@ -35,11 +35,8 @@ Atualmente estou focado em melhorar minhas habilidades existentes e, em breve, p
 ---
 
 ### 📁 Projetos em Destaque
-*(Dica: Substitua os links abaixo pelos links dos seus próprios repositórios aqui no GitHub!)*
 
-*   **[Sistema de Cadastro em PHP](https://github.com):** Aplicação desenvolvida para fixar conceitos de CRUD, conectando PHP com banco de dados MySQL.
-*   **[Interface Responsiva com CSS](https://github.com):** Projeto prático focando em estilização moderna e layouts que se adaptam ao celular e computador.
-*   **[Interatividade em JS](https://github.com):** Pequenos scripts e lógicas criadas para tornar páginas web mais dinâmicas.
+**TCC: Desenvolvimento da parte do front-end
 
 ---
 
@@ -54,5 +51,5 @@ Atualmente estou focado em melhorar minhas habilidades existentes e, em breve, p
 ---
 
 ### 📫 Como me encontrar
-- 💼 **LinkedIn:** [/in/seu-nome-de-usuario](https://linkedin.com)
+- 💼 **LinkedIn:** 
 - 📧 **E-mail:** kl4nn080908@gmail.com
